@@ -34,4 +34,4 @@ __block不管是ARC还是MRC模式下都可以使用，可以修饰对象，还�
 __weak只能在ARC模式下使用，也只能修饰对象（NSString），不能修饰基本数据类型（int）。  
 __block对象可以在block中被重新赋值，__weak不可以。  
 
-## 2. GCD线程队列
+## 3. GCD线程队列
