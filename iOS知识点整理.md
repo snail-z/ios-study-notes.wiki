@@ -43,7 +43,7 @@ dispatch_get_global_queue
 // 主队列，在主线程中运行，因为主线程只有一个，所以这是一个串行队列
 dispatch_get_main_queue 
 ```
-* 2. 除此之外，还可以自己生成队列  
+* _2. 除此之外，还可以自己生成队列_  
 ``` objc 
 // 从DISPATCH_QUEUE_SERIAL看出，这是串行队列
 dispatch_queue_create("com.demo.serialQueue", DISPATCH_QUEUE_SERIAL) 
