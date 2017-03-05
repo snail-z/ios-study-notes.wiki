@@ -55,3 +55,6 @@ dispatch_queue_create("com.demo.concurrentQueue", DISPATCH_QUEUE_CONCURRENT)
 dispatch_sync(..., ^(block)) // 同步线程
 dispatch_async(..., ^(block)) // 异步线程
 ``` 
+
+#### 同步与异步
+串行与并行针对的是队列，而同步与异步，针对的则是线程。最大的区别在于，同步线程要阻塞当前线程，必须要等待同步线程中的任务执行完，返回以后，才能继续执行下一任务；而异步线程则是不用等待。
