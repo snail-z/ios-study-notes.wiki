@@ -37,9 +37,21 @@ __block对象可以在block中被重新赋值，__weak不可以。
 ## 3. GCD线程队列
 #### GCD API  
 * _1. 系统标准提供的两个队列_
-``` objc 
+``` objc
 // 全局队列，也是一个并行队列
 dispatch_get_global_queue 
 // 主队列，在主线程中运行，因为主线程只有一个，所以这是一个串行队列
 dispatch_get_main_queue 
 ```
+* 2. 除此之外，还可以自己生成队列  
+``` objc 
+// 从DISPATCH_QUEUE_SERIAL看出，这是串行队列
+dispatch_queue_create("com.demo.serialQueue", DISPATCH_QUEUE_SERIAL) 
+// 同理，这是一个并行队列
+dispatch_queue_create("com.demo.concurrentQueue", DISPATCH_QUEUE_CONCURRENT)
+```   
+  接下来是同步与异步线程的创建：
+``` objc
+dispatch_sync(..., ^(block)) // 同步线程
+dispatch_async(..., ^(block)) // 异步线程
+``` 
