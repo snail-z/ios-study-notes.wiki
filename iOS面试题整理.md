@@ -32,3 +32,10 @@ NSString * str1=@"welcome";
 // 而后者需要先分配再初始化
 NSMutableString * mstr1=[[NSMutableString alloc] initWithString:@"welcome"]; 
 ```
+
+## 2. iOS中的block  
+  block本身是像对象一样可以retain，和release。但是，block在创建的时候，它的内存是分配在栈(stack)上，而不是在堆(heap)上。他本身的作于域是属于创建时候的作用域，一旦在创建时候的作用域外面调用block将导致程序崩溃。 使用retain也可以，但是block的retain行为默认是用copy的行为实现的， 因为block变量默认是声明为栈变量的，为了能够在block的声明域外使用，所以要把block拷贝（copy）到堆，所以说为了block属性声明和实际的操作一致，最好声明为copy。  
+#### __block和__weak有什么区别？  
+__block不管是ARC还是MRC模式下都可以使用，可以修饰对象，还可以修饰基本数据类型。  
+__weak只能在ARC模式下使用，也只能修饰对象（NSString），不能修饰基本数据类型（int）。  
+__block对象可以在block中被重新赋值，__weak不可以。
