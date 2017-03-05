@@ -35,3 +35,11 @@ __weak只能在ARC模式下使用，也只能修饰对象（NSString），不能
 __block对象可以在block中被重新赋值，__weak不可以。  
 
 ## 3. GCD线程队列
+#### GCD API  
+* _1. 系统标准提供的两个队列_
+``` objc 
+// 全局队列，也是一个并行队列
+dispatch_get_global_queue 
+// 主队列，在主线程中运行，因为主线程只有一个，所以这是一个串行队列
+dispatch_get_main_queue 
+```
