@@ -44,9 +44,58 @@
    六、其他   
 1、NSUserDefaultsDidChangeNotification 用户默认设置变化  
 2、NSCurrentLocaleDidChangeNotification 本地化语言变化  
+    
   
-*  触摸时间中的点  
+
+*  触摸事件中的点  
 translationInView： 该方法返回在横坐标上、纵坐标上拖动了多少像素  
 translationInView：获取到的是手指移动后，在相对坐标中的偏移量  
 locationInView:获取到的是手指点击屏幕实时的坐标点；   
 velocityInView：在指定坐标系统中pan gesture拖动的速度
+  
+    
+  
+
+* 修该iOS键盘上Return按钮的样式
+设置为搜索，并且监听它被点击了，做出响应，先设置Return按键的样式，  
+textField.returnKeyType = UIReturnKeySearch;//变为搜索按钮
+textField.delegate = self;//设置代理
+ 
+在代理方法中实现你想要的点击操作就可以了
+```objc
+- (BOOL)textFieldShouldReturn:(UITextField *)textField
+{
+    NSLog(@"点击了搜索");
+    return YES;
+}
+```
+这里有一些return按键的其他样式
+
+typedef NS_ENUM(NSInteger, UIReturnKeyType) {
+
+    UIReturnKeyDefault,
+
+    UIReturnKeyGo,//去往
+
+    UIReturnKeyGoogle,
+
+    UIReturnKeyJoin,//加入
+
+    UIReturnKeyNext,//下一步
+
+    UIReturnKeyRoute,
+
+    UIReturnKeySearch,//搜索
+
+    UIReturnKeySend,//发送
+
+    UIReturnKeyYahoo,
+
+    UIReturnKeyDone,//完成
+
+    UIReturnKeyEmergencyCall,
+
+    UIReturnKeyContinue NS_ENUM_AVAILABLE_IOS(9_0),
+
+};
+当然，要显示中文，还得设置info.plist中
