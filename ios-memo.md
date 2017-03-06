@@ -96,4 +96,6 @@ typedef NS_ENUM(NSInteger, UIReturnKeyType) {
     UIReturnKeyContinue NS_ENUM_AVAILABLE_IOS(9_0),
 
 };
-当然，要显示中文，还得设置info.plist中
+当然，要显示中文，还得设置info.plist中  
+  
+-----
