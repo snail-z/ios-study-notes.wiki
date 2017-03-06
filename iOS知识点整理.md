@@ -33,6 +33,8 @@ NSMutableString * mstr1=[[NSMutableString alloc] initWithString:@"welcome"]; 
 __block不管是ARC还是MRC模式下都可以使用，可以修饰对象，还可以修饰基本数据类型。  
 __weak只能在ARC模式下使用，也只能修饰对象，不能修饰基本数据类型。  
 __block对象可以在block中被重新赋值，__weak不可以。  
+  
+相比delegate的逻辑散落，blocks更加的优雅简洁，我对block比较深刻的体会就是它简化了回调的过程，可以让代码明显提高可读、可维护性和封装性。block的本质应该说是匿名函数，这是OC中所没有的，解决了方法不能传递问题。 
 
 ## 3. GCD线程队列
 #### GCD API  
