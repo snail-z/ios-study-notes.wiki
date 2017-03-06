@@ -55,4 +55,17 @@ _3._
     keyAnimation.additive = YES;
     [contentView.layer addAnimation:keyAnimation forKey:@"shakeAnimate"];
 }
+```  
+  
+_4._
+```objc
+// 增加监听
+[[NSNotificationCenter defaultCenter] addObserver:self
+                                         selector:@selector(appHasGoneInForeground:)
+                                      name:UIApplicationWillEnterForegroundNotification
+                                           object:nil];  
+// 别忘了删除监听
+[[NSNotificationCenter defaultCenter] removeObserver:self];   
+UIApplicationDidEnterBackgroundNotification  //进入后台
+UIApplicationWillEnterForegroundNotification //回到程序
 ```
