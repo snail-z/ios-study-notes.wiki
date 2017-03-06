@@ -41,4 +41,17 @@ _2._
     }
     return data;
 } 
+```  
+  
+```objc
+// 给对话框添加抖动动画
+- (void)shakeContentViewWithAnimate
+{
+    CAKeyframeAnimation *keyAnimation = [CAKeyframeAnimation animationWithKeyPath:@"position.x"];
+    keyAnimation.values = @[@0,@12,@-12,@12,@0];
+    keyAnimation.keyTimes = @[ @0, @(1 / 6.0), @(3 / 6.0), @(5 / 6.0), @1 ];
+    keyAnimation.duration = 0.2;
+    keyAnimation.additive = YES;
+    [contentView.layer addAnimation:keyAnimation forKey:@"shakeAnimate"];
+}
 ```
