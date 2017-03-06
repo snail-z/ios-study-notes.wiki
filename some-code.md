@@ -68,4 +68,20 @@ _4._
 [[NSNotificationCenter defaultCenter] removeObserver:self];   
 UIApplicationDidEnterBackgroundNotification  //进入后台
 UIApplicationWillEnterForegroundNotification //回到程序
+```  
+  
+_5._
+```objc
+// 设置阴影
+deleleBtn.layer.shadowColor = [UIColor greenColor].CGColor;
+deleleBtn.layer.shadowOffset = CGSizeMake(0, 0);
+deleleBtn.layer.shadowRadius = 3;
+deleleBtn.layer.shadowOpacity = 1.0;
+
+//去掉导航栏下方黑线
+[self.navigationController.navigationBar setBackgroundImage:[[UIImage alloc] init] forBarMetrics:UIBarMetricsDefault];
+self.navigationController.navigationBar.shadowImage = [[UIImage alloc] init];
+    
+// 隐藏导航栏
+[self.navigationController setNavigationBarHidden:NO];
 ```
