@@ -1,3 +1,4 @@
+-----  
 * 常见通知监听  
    一、键盘  
 1、UIKeyboardWillShowNotification-将要弹出键盘  
@@ -44,18 +45,15 @@
    六、其他   
 1、NSUserDefaultsDidChangeNotification 用户默认设置变化  
 2、NSCurrentLocaleDidChangeNotification 本地化语言变化  
-    
   
-
-*  触摸事件中的点  
+-----
+* 触摸事件中的点  
 translationInView： 该方法返回在横坐标上、纵坐标上拖动了多少像素  
 translationInView：获取到的是手指移动后，在相对坐标中的偏移量  
 locationInView:获取到的是手指点击屏幕实时的坐标点；   
-velocityInView：在指定坐标系统中pan gesture拖动的速度
+velocityInView：在指定坐标系统中pan gesture拖动的速度  
   
-    
-  
-
+-----  
 * 修该iOS键盘上Return按钮的样式
 设置为搜索，并且监听它被点击了，做出响应，先设置Return按键的样式，  
 textField.returnKeyType = UIReturnKeySearch;//变为搜索按钮
