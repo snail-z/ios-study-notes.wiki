@@ -43,6 +43,7 @@ _2._
 } 
 ```  
   
+_3._  
 ```objc
 // 给对话框添加抖动动画
 - (void)shakeContentViewWithAnimate
