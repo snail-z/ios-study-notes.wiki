@@ -36,6 +36,8 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
 1.6 CAAnimation —— 是所有动画对象的父类，负责控制动画的持续时间和速度，是个抽象类，不能直接使用，应该使用它具体的子类。  
   
   
+***
+
 ```objc
 /*
  1. CATransform3D CATransform3DMakeTranslation (CGFloat tx, CGFloat ty, CGFloat tz)
@@ -71,3 +73,4 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
  z：向Z轴方向旋转。值范围-1 --- 1之间
  */
 ```
+***
