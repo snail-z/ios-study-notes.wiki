@@ -1,0 +1,73 @@
+### Core Animation:
+
+1.1 基本布局动画apple文档： https://developer.apple.com/library/content/documentation/WindowsViews/Conceptual/ViewPG_iPhoneOS/AnimatingViews/AnimatingViews.html#//apple_ref/doc/uid/TP40009503-CH6-SW1 中的“Animations”部分
+
+
+1.2 Basic Animations : https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/Animation_Types_Timing/Articles/PropertyAnimations.html#//apple_ref/doc/uid/TP40006672-SW11 
+ 关键帧动画CAKeyframeAnimation，之所以叫做关键帧动画是因为，这个类可以实现，某一属性按照一串的数值进行动画，就好像制作动画的时候一帧一帧的制作一样。一般使用的时候  首先通过 animationWithKeyPath 方法 创建一个CAKeyframeAnimation实例
+
+1.3 关键帧动画的基础步骤
+	a.决定你想要做动画的属性(例如,框架,背景,锚点,位置,边框,等等) 
+	b.在动画对象值的区域中,指定开始,结束,和中间的值。这些都是你的关键帧(看清单 4-2)
+	c.使用 duration 这个字段指定动画的时间
+	d.通常来讲,通过使用 times 这个字段,来给每帧动画指定一个时间。如果你没有指定这些,核心动画就会通过你在 values 这个字段指定的值分割出时间段。
+	e.通常,指定时间功能来控制步调。 这些都是你需要做的。你创建你的动画和增加他们到层中。调用-addAnimation 就开始了动画。 
+
+1.4 
+ UIView和CALayer的选择
+	通过CALayer，就能做出跟UIImageView一样的界面效果。既然CALayer和UIView都能实现相同的显示效果，那究竟该选择谁好呢？
+	其实，对比CALayer，UIView多了一个事件处理的功能。也就是说，CALayer不能处理用户的触摸事件，而UIView可以
+所以，如果显示出来的东西需要跟用户进行交互的话，用UIView；如果不需要跟用户进行交互，用UIView或者CALayer都可以。当然，CALayer的性能会高一些，因为它少了事件处理的功能，更加轻量级。
+
+
+1.5 核心动画中所有类都遵守CAMediaTiming协议。
+CAAnaimation是个抽象类，不具备动画效果，必须用它的子类才有动画效果。
+
+CAAnimationGroup和CATransition才有动画效果，CAAnimationGroup是个动画组，可以同时进行缩放，旋转（同时进行多个动画）。
+
+CATransition是转场动画，界面之间跳转（切换）都可以用转场动画。
+
+CAPropertyAnimation也是个抽象类，本身不具备动画效果，只有子类才有。
+
+CABasicAnimation和CAKeyframeAnimation：
+CABasicAnimation基本动画，做一些简单效果。
+CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
+
+1.6 CAAnimation —— 是所有动画对象的父类，负责控制动画的持续时间和速度，是个抽象类，不能直接使用，应该使用它具体的子类。  
+  
+  
+```objc
+/*
+ 1. CATransform3D CATransform3DMakeTranslation (CGFloat tx, CGFloat ty, CGFloat tz)
+ 
+ 的参数意思就是
+ 
+ tx:：x平移。  ty：y平移。  tz：z平移
+ 
+ 
+ 
+ 
+ 2. CATransform3D CATransform3DMakeScale (CGFloat sx, CGFloat sy, CGFloat sz);
+ 
+ sx：X轴缩放，代表一个缩放比例，一般都是 0 --- 1 之间的数字。
+ 
+ sy：Y轴缩放。
+ 
+ sz：整体比例变换时，也就是m11（sx）== m22（sy）时，若m33（sz）>1，图形整体缩小，若0<1，图形整体放大，若m33（sz）<0，发生关于原点的对称等比变换。
+ 
+ 
+ 
+ 
+ 3. CATransform3D CATransform3DMakeRotation (CGFloat angle, CGFloat x, CGFloat y, CGFloat z);
+ 
+ 旋转效果。
+ 
+ angle：旋转的弧度，所以要把角度转换成弧度：角度 * M_PI / 180。
+ 
+ x：向X轴方向旋转。值范围-1 --- 1之间
+ 
+ y：向Y轴方向旋转。值范围-1 --- 1之间
+ 
+ z：向Z轴方向旋转。值范围-1 --- 1之间
+ */
+```
