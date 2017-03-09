@@ -73,4 +73,29 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
  z：向Z轴方向旋转。值范围-1 --- 1之间
  */
 ```
+***  
+ ```objc 
+  //创建UIImageView  
+  UIImageView *openningAnimation = [[UIImageView alloc] initWithFrame:CGRectMake(0,0,kUIScreen_Width,kUIScreen_Height)];  
+    openningAnimation.image = [UIImage imageNamed:@"image_last.png"];  
+   [self.view addSubview:openningAnimation];  
+  
+  //创建CAKeyframeAnimation  
+  CAKeyframeAnimation *animation = [CAKeyframeAnimation animationWithKeyPath:@"contents"];  
+   animation.duration = animationTime;  
+   animation.delegate = self;   
+  
+  //存放图片的数组  
+   NSMutableArray *array = [NSMutableArray array];  
+   for(NSUInteger i = 0;i < count ;i++) {  
+         
+        UIImage *img = [UIImage imageNamed:[NSString stringWithFormat:"image_%d.png",i]];  
+        CGImageRef cgimg = image.CGImage;  
+        [array addObject:(__bridge UIImage *)cgimg];  
+   }  
+  
+   animation.values = array;  
+  
+   [openningAnimation.layer addAnimation:animation forKey:nil]; 
+```
 ***
