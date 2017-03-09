@@ -32,4 +32,13 @@
    [content removeFromParentViewController];
 }
 // 
-```
+```  
+  
+! 注意点
+
+在调用[父视图控制器 addChildViewController:子视图控制器]之前，无需显式调用[子视图控制器 willMoveToParentViewController:父视图控制器]方法，因为已经默认调用了。
+在调用[父视图控制器 addChildViewController:子视图控制器]之后，要仅接着调用[子视图控制器 didMoveToParentViewController:父视图控制器]方法。
+在调用[子视图控制器 removeFromParentViewController]之前，必须先调用[子视图控制器 willMoveToParentViewController:nil]。
+在调用[子视图控制器 removeFromParentViewController]之后，无需显式调用[子视图控制器didMoveToParentViewController:父视图控制器]，因为已经默认调用了。
+在调用transitionFromViewController之前，调用[fromController willMoveToParentViewController:nil]。
+在调用transitionFromViewController之后，调用[toController didMoveToParentViewController:父视图控制器]。
