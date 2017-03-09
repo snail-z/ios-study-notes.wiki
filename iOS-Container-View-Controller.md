@@ -33,7 +33,7 @@
 }
 ```  
   
-#####! 注意点
+#####_! 注意点_
 在调用`[父视图控制器 addChildViewController:子视图控制器]`之前，无需显式调用`[子视图控制器 willMoveToParentViewController:父视图控制器]`方法，因为已经默认调用了。  
 在调用`[父视图控制器 addChildViewController:子视图控制器]`之后，要仅接着调用`[子视图控制器 didMoveToParentViewController:父视图控制器]`方法。  
 在调用`[子视图控制器 removeFromParentViewController]`之前，必须先调用`[子视图控制器 willMoveToParentViewController:nil]`。  
