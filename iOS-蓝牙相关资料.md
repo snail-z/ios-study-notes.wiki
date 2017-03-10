@@ -29,8 +29,8 @@
 ======
 参考：  
 iOS开发之玩转蓝牙CoreBluetooth[http://mrpeak.cn/blog/ios-bluetooth/]  
-『CoreBluetooth』－专业做蓝牙开发，谈及很多细节问题［http://www.saitjr.com/ios/core-bluetooth-read-write-as-central-role-best-practices.html］   
-iOS-Bluetooth-MFI&BLE［http://www.itdadao.com/articles/c15a396414p0.html］    
+『CoreBluetooth』－专业做蓝牙开发，谈及很多细节问题[http://www.saitjr.com/ios/core-bluetooth-read-write-as-central-role-best-practices.html]   
+iOS-Bluetooth-MFI&BLE[http://www.itdadao.com/articles/c15a396414p0.html]    
 手环蓝牙对接[http://www.jianshu.com/p/ee4fef3762ef]  
 蓝牙相关流程[http://www.it610.com/article/3658778.htm]  
 
