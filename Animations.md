@@ -40,15 +40,9 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
 
 ```objc
 /*
- 1. CATransform3D CATransform3DMakeTranslation (CGFloat tx, CGFloat ty, CGFloat tz)
- 
- 的参数意思就是
- 
+ 1. CATransform3D CATransform3DMakeTranslation (CGFloat tx, CGFloat ty, CGFloat tz) 的参数意思就是
  tx:：x平移。  ty：y平移。  tz：z平移
- 
- 
- 
- 
+
  2. CATransform3D CATransform3DMakeScale (CGFloat sx, CGFloat sy, CGFloat sz);
  
  sx：X轴缩放，代表一个缩放比例，一般都是 0 --- 1 之间的数字。
@@ -56,12 +50,8 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
  sy：Y轴缩放。
  
  sz：整体比例变换时，也就是m11（sx）== m22（sy）时，若m33（sz）>1，图形整体缩小，若0<1，图形整体放大，若m33（sz）<0，发生关于原点的对称等比变换。
- 
- 
- 
- 
- 3. CATransform3D CATransform3DMakeRotation (CGFloat angle, CGFloat x, CGFloat y, CGFloat z);
- 
+
+ 3. CATransform3D CATransform3DMakeRotation (CGFloat angle, CGFloat x, CGFloat y, CGFloat z); 
  旋转效果。
  
  angle：旋转的弧度，所以要把角度转换成弧度：角度 * M_PI / 180。
@@ -95,7 +85,61 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
    }  
   
    animation.values = array;  
-  
    [openningAnimation.layer addAnimation:animation forKey:nil]; 
 ```
-***
+***  
+    
+```objc
+- 一些动画参数说明 -
+UIViewAnimationOptionLayoutSubviews //提交动画的时候布局子控件，表示子控件将和父控件一同动画。
+
+UIViewAnimationOptionAllowUserInteraction //动画时允许用户交流，比如触摸
+
+UIViewAnimationOptionBeginFromCurrentState //从当前状态开始动画
+
+UIViewAnimationOptionRepeat //动画无限重复
+
+UIViewAnimationOptionAutoreverse //执行动画回路,前提是设置动画无限重复
+
+UIViewAnimationOptionOverrideInheritedDuration //忽略外层动画嵌套的执行时间
+
+UIViewAnimationOptionOverrideInheritedCurve //忽略外层动画嵌套的时间变化曲线
+
+UIViewAnimationOptionAllowAnimatedContent //通过改变属性和重绘实现动画效果，如果key没有提交动画将使用快照
+
+UIViewAnimationOptionShowHideTransitionViews //用显隐的方式替代添加移除图层的动画效果
+
+UIViewAnimationOptionOverrideInheritedOptions //忽略嵌套继承的选项
+
+//时间函数曲线相关
+
+UIViewAnimationOptionCurveEaseInOut //时间曲线函数，由慢到快
+
+UIViewAnimationOptionCurveEaseIn //时间曲线函数，由慢到特别快
+
+UIViewAnimationOptionCurveEaseOut //时间曲线函数，由快到慢
+
+UIViewAnimationOptionCurveLinear //时间曲线函数，匀速
+
+//转场动画相关的
+
+UIViewAnimationOptionTransitionNone //无转场动画
+
+UIViewAnimationOptionTransitionFlipFromLeft //转场从左翻转
+
+UIViewAnimationOptionTransitionFlipFromRight //转场从右翻转
+
+UIViewAnimationOptionTransitionCurlUp //上卷转场
+
+UIViewAnimationOptionTransitionCurlDown //下卷转场
+
+UIViewAnimationOptionTransitionCrossDissolve //转场交叉消失
+
+UIViewAnimationOptionTransitionFlipFromTop //转场从上翻转
+
+UIViewAnimationOptionTransitionFlipFromBottom //转场从下翻转
+
+　补充：关于最后一组转场动画它一般是用在这个方法中的：
+　　　　[UIView transitionFromView: toView: duration: options: completion:^(BOOL finished) {}];
+　该方法效果是插入一面视图移除一面视图，期间可以使用一些转场动画效果。  
+```
