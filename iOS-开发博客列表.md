@@ -10,4 +10,4 @@
 [小明的水果开发blog](http://c0ming.me/)|
 [Auto Layout Club](https://autolayout.club/)|
 [// TODO](http://www.saitjr.com/)(<u>带友链</u>)|
-[http://www.jianshu.com/p/b2585c37e14b]
+[霖溦](http://www.jianshu.com/p/b2585c37e14b)|
