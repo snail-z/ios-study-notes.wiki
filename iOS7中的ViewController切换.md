@@ -1,5 +1,5 @@
 
-原文链接 - [iOS 7 自定义ViewController动画切换](https://onevcat.com/2013/10/vc-transition-in-ios7/)
+参考资料 - [iOS 7 自定义ViewController动画切换](https://onevcat.com/2013/10/vc-transition-in-ios7/)
  
 ### @protocol UIViewControllerContextTransitioning
 这个接口用来提供切换上下文给开发者使用，包含了从哪个VC到哪个VC等各类信息，一般不需要开发者自己实现。具体来说，iOS7的自定义切换目的之一就是切换相关代码解耦，在进行VC切换时，做切换效果实现的时候必须要需要切换前后VC的一些信息，系统在新加入的API的比较的地方都会提供一个实现了该接口的对象，以供我们使用。
