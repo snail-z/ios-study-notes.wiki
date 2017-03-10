@@ -1,7 +1,7 @@
-BlueTooth：  
+##### BlueTooth：  
 流程：建立中心角色—扫描外设（discover）—连接外设(connect)—扫描外设中的服务和特征(discover)—与外设做数据交互(explore and interact)—断开连接(disconnect)。
   
-细节：  
+##### 细节：  
 1. 设置过滤条件  
 2. 扫描蓝牙外设列表  
 3. 自定义服务  
