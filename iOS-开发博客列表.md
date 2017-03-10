@@ -2,6 +2,7 @@
 博客列表|
 :---:
 [OneV's Den](http://onevcat.com) |
+[刘彦玮的技术博客](http://liuyanwei.jumppo.com/index.html)|
 [Luke's Homepage](http://geeklu.com) |  
 [DevShen Blog](http://devshen.github.io)|  
 [KittenYang](http://kittenyang.com/author/kittenyang/) |  
