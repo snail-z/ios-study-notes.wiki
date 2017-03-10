@@ -87,10 +87,10 @@ CAKeyframeAnimation帧动画，做一些连续的流畅的动画。
    animation.values = array;  
    [openningAnimation.layer addAnimation:animation forKey:nil]; 
 ```
-***  
-    
+***    
+  
+#### - iOS动画中的枚举UIViewAnimationOptions -
 ```objc
-- 一些动画参数说明 -
 UIViewAnimationOptionLayoutSubviews //提交动画的时候布局子控件，表示子控件将和父控件一同动画。
 
 UIViewAnimationOptionAllowUserInteraction //动画时允许用户交流，比如触摸
