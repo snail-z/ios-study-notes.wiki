@@ -143,3 +143,18 @@ UIViewAnimationOptionTransitionFlipFromBottom //转场从下翻转
 　　　　[UIView transitionFromView: toView: duration: options: completion:^(BOOL finished) {}];
 　该方法效果是插入一面视图移除一面视图，期间可以使用一些转场动画效果。  
 ```
+
+> ##### iOS usingSpringWithDamping动画   
+```objc
+// - usingSpringWithDamping的范围为0.0f到1.0f，数值越小「弹簧」的振动效果越明显
+// - initialSpringVelocity表示初始的速度，数值越大一开始移动越快
+[UIView animateWithDuration:duration
+                          delay:0.0
+         usingSpringWithDamping:0.6
+          initialSpringVelocity:0.0
+                        options:UIViewAnimationOptionCurveLinear
+                     animations:^{
+                     } completion:^(BOOL finished) {
+                     }];   
+``` 
+ usingSpringWithDamping的UIView动画API是iOS7新加入的，描述了一个模拟弹簧动作的动画曲线，我们在这里只做使用，更多信息可以参看[相关文档](https://developer.apple.com/reference/uikit/uiview#//apple_ref/occ/clm/UIView/animateWithDuration:delay:usingSpringWithDamping:initialSpringVelocity:options:animations:completion:)；（顺便多说一句，iOS7中对UIView动画添加了一个很方便的Category，UIViewKeyframeAnimations。使用其中方法可以为UIView动画添加关键帧动画）   
