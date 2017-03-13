@@ -2,7 +2,7 @@
 * Xcode 8 中提供了开发插件的扩展    
 注释：
 command+option + ／  
-这个是查询系统方法属性和类等等：  command+ shift + o 
+这个是查询系统方法属性和类等等：  command+ shift + o   
 这个是选中当前一行：  control + shift + A  
 这个是选中当前光标后的一行内容：  control + shift + E
 
