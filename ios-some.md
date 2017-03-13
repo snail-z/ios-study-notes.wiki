@@ -4,8 +4,10 @@
 command+option + ／  
 这个是查询系统方法属性和类等等：  command+ shift + o   
 这个是选中当前一行：  control + shift + A  
-这个是选中当前光标后的一行内容：  control + shift + E
-
+这个是选中当前光标后的一行内容：  control + shift + E  
+  
+_common+shift+O 搜索文件 common+shift+J 定位到当前编辑的文件_
+  
 * 常见通知监听  
    一、键盘  
 1、UIKeyboardWillShowNotification-将要弹出键盘  
