@@ -13,4 +13,5 @@
 [简书 - 霖溦](http://www.jianshu.com/u/c8f8558a4b1d)| 
 [MrPeak杂货铺](http://mrpeak.cn/)|
 [GurgleSSH](http://gurglessh.github.io/)|
-[潘柏信个人站](http://baixin.io/#blog)|
+[潘柏信个人站](http://baixin.io/#blog)|  
+[AYJk的技术博客](http://ayjkdev.top)|
